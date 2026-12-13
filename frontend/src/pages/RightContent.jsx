@@ -5,9 +5,9 @@ import { Folder, Ellipsis, Pencil } from "lucide-react";
 const RightContent = () => {
   return (
     <div className="bg-gray-400 h-full w-full rounded-tl-3xl p-10">
-      <h2 className="text-3xl font-bold">Recent Folders</h2>
-      <nav className="h-10 w-full flex items-center gap-10 m-2">
-        <a href="">Today</a>
+      <h2 className="text-3xl font-bold font-serif">Recent Folders</h2>
+      <nav className="h-10 w-full flex items-center gap-10 m-2 font-serif">
+        <a href="" >Today</a>
         <a href="">This Week</a>
         <a href="">Older</a>
       </nav>
@@ -36,8 +36,8 @@ const RightContent = () => {
         </div>
       </div>
 
-      <h2 className="text-3xl font-bold">My Notes</h2>
-      <nav className="h-10 w-full flex items-center gap-10 m-2">
+      <h2 className="text-3xl font-bold font-serif">My Notes</h2>
+      <nav className="h-10 w-full flex items-center gap-10 m-2 font-serif">
         <a href="">Today</a>
         <a href="">This Week</a>
         <a href="">Older</a>
