@@ -4,7 +4,7 @@ import { Folder, Ellipsis, Pencil } from "lucide-react";
 
 const Home = () => {
   return (
-    <div className="bg-gray-400 h-full w-full rounded-tl-3xl p-10">
+    <div className="bg-gray-300 h-full w-full rounded-tl-3xl p-10">
       <h2 className="text-3xl font-bold font-serif">Recent Folders</h2>
       <nav className="h-10 w-full flex items-center gap-10 m-2 font-serif">
         <a href="" >Today</a>

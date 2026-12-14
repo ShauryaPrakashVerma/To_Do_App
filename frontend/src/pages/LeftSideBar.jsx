@@ -4,7 +4,7 @@ import { House, StickyNotes } from 'lucide-react'
 
 const LeftSideBar = () => {
   return (
-    <div className="h-full w-50 bg-black flex flex-col p-5">
+    <div className="h-full w-70 bg-black flex flex-col p-5">
       <div className="flex gap-2 border-b border-white py-4">
         <House size={24} strokeWidth={3} className="text-white"/>
         <NavLink to="/" className="text-white">

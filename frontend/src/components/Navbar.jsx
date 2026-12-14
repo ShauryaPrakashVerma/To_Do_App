@@ -5,7 +5,7 @@ import { NotepadText, Menu } from "lucide-react";
 const Navbar = () => {
   return (
     <div className="h-33 w-screen bg-black flex justify-between items-center px-5">
-      <div className="flex gap-30">
+      <div className="flex gap-50">
         <NotepadText size={35} className="text-white" />
         <h1 className="text-white text-3xl font-bold font-serif">NOTES</h1>
       </div>
